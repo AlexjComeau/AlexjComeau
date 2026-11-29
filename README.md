@@ -8,17 +8,30 @@
 
 <p align="center">
   <a href="https://acomeau.com">acomeau.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://rouchat.com">rouchat.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://modmyclaude.com">modmyclaude.com</a>
+  <a href="https://github.com/AlexjComeau/marmalade">marmalade</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://modmyclaude.com">modmyclaude.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#building-growth-systems-too">say hi</a>
 </p>
 
-**Go-to-market engineer.** I build the systems that make a product grow: the pipelines, agents and tools that turn one launch into a hundred touchpoints, then measure what moved. Technical enough to ship the whole thing, close enough to the market to know what is worth shipping.
+**Go-to-market engineer.** I codify growth. The playbook most teams run by hand becomes pipelines, agents and tools that run every day, turn one launch into a hundred touchpoints and measure what moved. Technical enough to ship the whole thing, close enough to the market to know what is worth shipping.
 
 Almost every Sunday I build something I find interesting. Some of it is below.
 
 ## Systems that grow
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/AlexjComeau/marmalade"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/marmalade-banner-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="assets/marmalade-banner-light.svg">
+        <img src="assets/marmalade-banner-light.svg" alt="Marmalade: find out which brands AI recommends to your buyers." width="100%">
+      </picture></a>
+      <h3><a href="https://github.com/AlexjComeau/marmalade">Marmalade</a></h3>
+      <b>Stop paying hundreds for AEO / GEO.</b> An open-source AI visibility tracker. It asks ChatGPT, Gemini, Perplexity, Claude and the other AI engines the questions a buyer would ask, shows which brands they name, and gives you a ranked plan for what to fix. It runs on your machine and costs only the API calls.<br><br>
+      <a href="https://github.com/AlexjComeau/marmalade">AlexjComeau/&#8203;marmalade</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/AlexjComeau/marmalade/blob/main/docs/compare.md">How it compares to the paid trackers</a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://rouchat.com"><img src="assets/card-rou.jpg" alt="Rou: your AI co-pilot for WhatsApp" width="100%"></a>
@@ -39,16 +52,13 @@ Almost every Sunday I build something I find interesting. Some of it is below.
       A brief goes in, finished cuts come out in both aspect ratios: script, voice, footage, render, publish. Remotion compositions, generated media and the checks that keep the output honest.
     </td>
     <td width="50%" valign="top">
-      <img src="assets/card-search.svg" alt="A grid of buyer questions against AI assistants, each answer checked for who gets named" width="100%">
-      <h3>AI search tracker</h3>
-      Every morning it asks ChatGPT, Perplexity, Gemini and the other assistants the questions buyers actually ask in a category, records which products get named, and charts share of voice over time. The SEO dashboard for the answer-engine era.
+      <a href="https://www.youtube.com/watch?v=s4rBbqpsCls"><img src="assets/launch-film.gif" alt="Launch film teaser: what are you paying to trade?" width="100%"></a>
+      <h3><a href="https://www.youtube.com/watch?v=s4rBbqpsCls">Launch film</a></h3>
+      A launch film built on that pipeline.<br><br>
+      <a href="https://www.youtube.com/watch?v=s4rBbqpsCls">Watch the full cut on YouTube</a>
     </td>
   </tr>
 </table>
-
-<p align="center"><a href="https://www.youtube.com/watch?v=s4rBbqpsCls"><img src="assets/launch-film.gif" alt="Launch film: what are you paying to trade? And on Senpi? 0% trading fees." width="80%"></a></p>
-
-<p align="center"><sub>A launch film built on that pipeline. <a href="https://www.youtube.com/watch?v=s4rBbqpsCls">Watch the full cut on YouTube</a>.</sub></p>
 
 ## Built and running
 
@@ -72,6 +82,16 @@ Day-job systems, built end to end and running daily.
     <td width="50%" valign="top"><b>Real-time alert loop</b><br>Slack alerts only when a market or whale event clears a high bar.</td>
   </tr>
 </table>
+
+## Building growth systems too?
+
+I like comparing notes with the best of the best in go-to-market engineering. Send me the system you're proudest of, or follow along for the next build.
+
+<p>
+  <a href="https://x.com/acomeau15">X @acomeau15</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/alexcomeau/">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://acomeau.com">acomeau.com</a>
+</p>
 
 ## Shipping, measured
 
