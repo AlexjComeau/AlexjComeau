@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://acomeau.com">acomeau.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://github.com/AlexjComeau/marmalade">marmalade</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://hyperwrapped.io">hyperwrapped.io</a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://modmyclaude.com">modmyclaude.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#building-growth-systems-too">say hi</a>
 </p>
@@ -30,6 +31,14 @@ Almost every Sunday I build something I find interesting. Some of it is below.
       <h3><a href="https://github.com/AlexjComeau/marmalade">Marmalade</a></h3>
       <b>Stop paying hundreds for AEO / GEO.</b> An open-source AI visibility tracker. It asks ChatGPT, Gemini, Perplexity, Claude and the other AI engines the questions a buyer would ask, shows which brands they name, and gives you a ranked plan for what to fix. It runs on your machine and costs only the API calls.<br><br>
       <a href="https://github.com/AlexjComeau/marmalade">AlexjComeau/&#8203;marmalade</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/AlexjComeau/marmalade/blob/main/docs/compare.md">How it compares to the paid trackers</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://hyperwrapped.io"><img src="assets/hyperwrapped.gif" alt="Three phones playing a Hyperliquid Wrapped demo film: top trade, trading fees and trader type" width="100%"></a>
+      <h3><a href="https://hyperwrapped.io">Hyperliquid Wrapped</a></h3>
+      <b>Your year on Hyperliquid, replayed.</b> Paste a public trading address and get a short portrait film of your 2026: top market, best and toughest trade, fees paid, trader type. It ends on a share card made for X, so every film is an invite to make the next one. No wallet connection needed, and it works wherever you trade.<br><br>
+      <a href="https://hyperwrapped.io">hyperwrapped.io</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://hyperwrapped.io/demo/wrapped-0.mp4">Watch a demo film</a>
     </td>
   </tr>
   <tr>
