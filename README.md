@@ -34,7 +34,7 @@ Almost every Sunday I build something I find interesting. Some of it is below.
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td colspan="2" valign="top" align="center">
       <a href="https://hyperwrapped.io"><img src="assets/hyperwrapped.gif" alt="Three phones playing a Hyperliquid Wrapped demo film: top trade, trading fees and trader type" width="100%"></a>
       <h3><a href="https://hyperwrapped.io">Hyperliquid Wrapped</a></h3>
       <b>Your year on Hyperliquid, replayed.</b> Paste a public trading address and get a short portrait film of your 2026: top market, best and toughest trade, fees paid, trader type. It ends on a share card made for X, so every film is an invite to make the next one. No wallet connection needed, and it works wherever you trade.<br><br>
