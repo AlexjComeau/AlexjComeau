@@ -14,7 +14,7 @@ import datetime, json, math, os, sys, urllib.request
 from pathlib import Path
 
 LOGIN = "AlexjComeau"
-QUERY = """query($login:String!){ user(login:$login){ contributionsCollection{ contributionCalendar{
+QUERY = """query($login:String!,$from:DateTime,$to:DateTime){ user(login:$login){ contributionsCollection(from:$from,to:$to){ contributionCalendar{
   totalContributions weeks{ contributionDays{ date weekday contributionCount contributionLevel } } } } } }"""
 
 THEMES = {
@@ -27,6 +27,7 @@ LEVEL = {"NONE": 0, "FIRST_QUARTILE": 1, "SECOND_QUARTILE": 2, "THIRD_QUARTILE":
 
 W = 1120                      # viewBox width; README shows it at about 0.77x
 WEEKS = int(os.environ.get("SKYLINE_WEEKS", "53"))   # how many trailing weeks to draw
+YEAR = os.environ.get("SKYLINE_YEAR", "")            # set (e.g. "2026") to draw that calendar year to date instead
 VXR, VYR, UYR = -0.414, 0.373, 0.130   # day step and weekly drop, as fractions of one week's width
 CELL = 0.84                   # block footprint, the rest is gap
 MINH = 5.0                    # shortest non-empty block, px
@@ -37,7 +38,12 @@ def fetch():
     token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
     if not token:
         sys.exit("GH_TOKEN is not set")
-    body = json.dumps({"query": QUERY, "variables": {"login": LOGIN}}).encode()
+    variables = {"login": LOGIN}
+    if YEAR:
+        now = datetime.datetime.now(datetime.timezone.utc)
+        end = min(now, datetime.datetime(int(YEAR), 12, 31, 23, 59, 59, tzinfo=datetime.timezone.utc))
+        variables.update({"from": f"{YEAR}-01-01T00:00:00Z", "to": end.strftime("%Y-%m-%dT%H:%M:%SZ")})
+    body = json.dumps({"query": QUERY, "variables": variables}).encode()
     req = urllib.request.Request("https://api.github.com/graphql", data=body, headers={
         "Authorization": f"bearer {token}", "Content-Type": "application/json", "User-Agent": "profile-skyline"})
     with urllib.request.urlopen(req, timeout=30) as r:
@@ -108,9 +114,9 @@ def svg(cal, theme):
     H = int(P(n, 7)[1] + 30)
     ty = H - 58                                       # text block: bottom-left, under the high end of the strip
     busiest = datetime.date.fromisoformat(s["busiest_date"]).strftime("%-d %b")
-    span = "the last year" if n >= 52 else f"the last {n} weeks"
+    span = YEAR if YEAR else ("the last year" if n >= 52 else f"the last {n} weeks")
     facts = f'{s["best_streak"]}-day best streak  /  {s["busiest"]:,} on {busiest}  /  {s["average"]:.0f} a day'
-    short = "contributions in the last year" if n >= 52 else f"contributions in {n} weeks"
+    short = f"contributions in {YEAR}" if YEAR else ("contributions in the last year" if n >= 52 else f"contributions in {n} weeks")
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{s["total"]:,} contributions in {span}, drawn as a skyline: one block per day.">
 <style>
   text{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}}

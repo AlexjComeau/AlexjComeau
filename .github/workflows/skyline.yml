@@ -29,7 +29,7 @@ jobs:
       - name: Draw the skyline
         env:
           GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
-          SKYLINE_WEEKS: "34"   # trailing weeks to draw; 53 is the full year
+          SKYLINE_YEAR: "2026"  # draw this calendar year to date; remove to fall back to SKYLINE_WEEKS
         run: python3 assets/make_skyline.py
 
       - name: Commit if it changed

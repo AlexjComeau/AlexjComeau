@@ -107,7 +107,7 @@ I like comparing notes with the best of the best in go-to-market engineering. Se
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/skyline-light.svg">
-  <img alt="The last 34 weeks of contributions drawn as a skyline, one block per day" src="assets/skyline-light.svg" width="100%">
+  <img alt="Every 2026 contribution drawn as a skyline, one block per day" src="assets/skyline-light.svg" width="100%">
 </picture>
 
 <p align="center">
