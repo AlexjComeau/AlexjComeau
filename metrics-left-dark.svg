@@ -16,19 +16,19 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 411mb of code in 64634 edited files across 15092 commits</small>
+                <small>estimation from 427mb of code in 65094 edited files across 15108 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="184.0850561145597" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="184.0850561145597" y="0" width="114.89662037903005" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="298.98167649358976" y="0" width="101.3190392384441" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="400.30071573203384" y="0" width="54.529475389163665" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="454.8301911211976" y="0" width="5.147879998948715" height="8" fill="#336790"/>
-                    <rect mask="url(#languages-bar)" x="459.97807112014624" y="0" width="0.021790908136218427" height="8" fill="#AA6746"/>
-                    <rect mask="url(#languages-bar)" x="459.99986202828245" y="0" width="0.00013797171752255434" height="8" fill="#3B2F63"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="235.06640300860536" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="235.06640300860536" y="0" width="93.62140017265595" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="328.6878031812613" y="0" width="82.55795763495445" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="411.2457608162158" y="0" width="44.54171540143241" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="455.7874762176482" y="0" width="4.194655437492321" height="8" fill="#336790"/>
+                    <rect mask="url(#languages-bar)" x="459.9821316551405" y="0" width="0.017755921140382214" height="8" fill="#AA6746"/>
+                    <rect mask="url(#languages-bar)" x="459.99988757628086" y="0" width="0.0001124237191318225" height="8" fill="#3B2F63"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -40,8 +40,8 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>81.7k lines</div>
-                                <div>40.02%</div>
+                                <div>103k lines</div>
+                                <div>51.1%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -53,7 +53,7 @@
                             </div>
                             <small>
                                 <div>317k lines</div>
-                                <div>22.03%</div>
+                                <div>17.95%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -65,7 +65,7 @@
                             </div>
                             <small>
                                 <div>14.6k lines</div>
-                                <div>1.12%</div>
+                                <div>0.91%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -91,7 +91,7 @@
                             </div>
                             <small>
                                 <div>286k lines</div>
-                                <div>24.98%</div>
+                                <div>20.35%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -102,8 +102,8 @@
                                 Python
                             </div>
                             <small>
-                                <div>99.2k lines</div>
-                                <div>11.85%</div>
+                                <div>99.5k lines</div>
+                                <div>9.68%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -485,7 +485,7 @@
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="15.36036036036036 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="15.515515515515517 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g transform="translate(4 4)" fill="none" fill-rule="evenodd">
@@ -508,12 +508,12 @@
                                 <div class="title">
                                     <span class="prefix"></span>
                                     Maintainer
-                                    <span class="gh">ranked 494k out of 371m repositories</span>
+                                    <span class="gh">ranked 490k out of 371m repositories</span>
                                     <div class="value-wrapper">
-                                        <div class="value">100</div>
+                                        <div class="value">101</div>
                                     </div>
                                 </div>
-                                <div class="text">Maintaining a repository with 100 stars</div>
+                                <div class="text">Maintaining a repository with 101 stars</div>
                             </div>
                         </div>
                         <div class="achievement c largeable-width-half">
