@@ -11,24 +11,24 @@
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                         <path fill-rule="evenodd" d="M1.5 2.75a.25.25 0 01.25-.25h12.5a.25.25 0 01.25.25v8.5a.25.25 0 01-.25.25h-6.5a.75.75 0 00-.53.22L4.5 14.44v-2.19a.75.75 0 00-.75-.75h-2a.25.25 0 01-.25-.25v-8.5zM1.75 1A1.75 1.75 0 000 2.75v8.5C0 12.216.784 13 1.75 13H3v1.543a1.457 1.457 0 002.487 1.03L8.061 13h6.189A1.75 1.75 0 0016 11.25v-8.5A1.75 1.75 0 0014.25 1H1.75zm5.03 3.47a.75.75 0 010 1.06L5.31 7l1.47 1.47a.75.75 0 01-1.06 1.06l-2-2a.75.75 0 010-1.06l2-2a.75.75 0 011.06 0zm2.44 0a.75.75 0 000 1.06L10.69 7 9.22 8.47a.75.75 0 001.06 1.06l2-2a.75.75 0 000-1.06l-2-2a.75.75 0 00-1.06 0z"/>
                     </svg>
-                    13 Languages
+                    14 Languages
                 </h2>
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 436mb of code in 65389 edited files across 15147 commits</small>
+                <small>estimation from 437mb of code in 65825 edited files across 15195 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="256.8120734342908" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="256.8120734342908" y="0" width="84.63884666109706" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="341.45092009538786" y="0" width="74.55551957165112" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="416.006439667039" y="0" width="40.19237458428529" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="456.1988142513243" y="0" width="3.7850621844321393" height="8" fill="#336790"/>
-                    <rect mask="url(#languages-bar)" x="459.98387643575643" y="0" width="0.01602211830261754" height="8" fill="#AA6746"/>
-                    <rect mask="url(#languages-bar)" x="459.99989855405903" y="0" width="0.00010144594097423057" height="8" fill="#3B2F63"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="255.88359678374857" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="255.88359678374857" y="0" width="84.51469801058606" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="340.3982947943346" y="0" width="74.30506337444473" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="414.70335816877935" y="0" width="41.50919886404587" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="456.2125570328252" y="0" width="3.7713776959573604" height="8" fill="#336790"/>
+                    <rect mask="url(#languages-bar)" x="459.9839347287826" y="0" width="0.015964192043399" height="8" fill="#AA6746"/>
+                    <rect mask="url(#languages-bar)" x="459.999898920826" y="0" width="0.00010107917399856906" height="8" fill="#3B2F63"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -41,7 +41,7 @@
                             </div>
                             <small>
                                 <div>112k lines</div>
-                                <div>55.83%</div>
+                                <div>55.63%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -53,7 +53,7 @@
                             </div>
                             <small>
                                 <div>317k lines</div>
-                                <div>16.21%</div>
+                                <div>16.15%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -90,8 +90,8 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>286k lines</div>
-                                <div>18.4%</div>
+                                <div>287k lines</div>
+                                <div>18.37%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -102,8 +102,8 @@
                                 Python
                             </div>
                             <small>
-                                <div>99.5k lines</div>
-                                <div>8.74%</div>
+                                <div>103k lines</div>
+                                <div>9.02%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -182,7 +182,7 @@
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="96.875 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="116.25 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g stroke-linecap="round" stroke-width="2" fill="none" fill-rule="evenodd">
@@ -201,10 +201,10 @@
                                     <span class="prefix">Super</span>
                                     polyglot
                                     <div class="value-wrapper">
-                                        <div class="value">13</div>
+                                        <div class="value">14</div>
                                     </div>
                                 </div>
-                                <div class="text">Using 13 different programming languages</div>
+                                <div class="text">Using 14 different programming languages</div>
                             </div>
                         </div>
                         <div class="achievement a largeable-width-half">
@@ -256,7 +256,7 @@
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="121.41666666666667 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="123.48333333333333 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g stroke-width="2" fill="none" fill-rule="evenodd">
@@ -278,10 +278,10 @@
                                     <span class="prefix">Great</span>
                                     deployer
                                     <div class="value-wrapper">
-                                        <div class="value">435</div>
+                                        <div class="value">439</div>
                                     </div>
                                 </div>
-                                <div class="text">Repositories have been deployed 435 times</div>
+                                <div class="text">Repositories have been deployed 439 times</div>
                             </div>
                         </div>
                         <div class="achievement b largeable-width-half">
@@ -368,7 +368,7 @@
                                 <div class="title">
                                     <span class="prefix"></span>
                                     Inspirer
-                                    <span class="gh">ranked 173k out of 373m repositories</span>
+                                    <span class="gh">ranked 174k out of 373m repositories</span>
                                     <div class="value-wrapper">
                                         <div class="value">94</div>
                                     </div>
@@ -386,7 +386,7 @@
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="122.28643216080401 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="126.18090452261306 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g stroke-width="2" fill="none" fill-rule="evenodd">
@@ -414,10 +414,10 @@
                                     <span class="prefix"></span>
                                     Contributor
                                     <div class="value-wrapper">
-                                        <div class="value">158</div>
+                                        <div class="value">163</div>
                                     </div>
                                 </div>
-                                <div class="text">Opened 158 pull requests</div>
+                                <div class="text">Opened 163 pull requests</div>
                             </div>
                         </div>
                         <div class="achievement c largeable-width-half">
@@ -485,7 +485,7 @@
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="32.73773773773774 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="32.89289289289289 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g transform="translate(4 4)" fill="none" fill-rule="evenodd">
@@ -508,12 +508,12 @@
                                 <div class="title">
                                     <span class="prefix"></span>
                                     Maintainer
-                                    <span class="gh">ranked 268k out of 373m repositories</span>
+                                    <span class="gh">ranked 267k out of 373m repositories</span>
                                     <div class="value-wrapper">
-                                        <div class="value">212</div>
+                                        <div class="value">213</div>
                                     </div>
                                 </div>
-                                <div class="text">Maintaining a repository with 212 stars</div>
+                                <div class="text">Maintaining a repository with 213 stars</div>
                             </div>
                         </div>
                         <div class="achievement c largeable-width-half">
@@ -526,7 +526,7 @@
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="7.788944723618091 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="8.5678391959799 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g stroke-linecap="round" stroke-width="2" fill="none" fill-rule="evenodd">
@@ -554,10 +554,10 @@
                                     <span class="prefix"></span>
                                     Reviewer
                                     <div class="value-wrapper">
-                                        <div class="value">11</div>
+                                        <div class="value">12</div>
                                     </div>
                                 </div>
-                                <div class="text">Reviewed 11 pull requests</div>
+                                <div class="text">Reviewed 12 pull requests</div>
                             </div>
                         </div>
                         <div class="achievement c largeable-width-half">
