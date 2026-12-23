@@ -16,19 +16,19 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 437mb of code in 65874 edited files across 15203 commits</small>
+                <small>estimation from 437mb of code in 65892 edited files across 15206 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="255.30030383840938" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="255.30030383840938" y="0" width="84.34671480843072" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="339.6470186468401" y="0" width="74.1356831569784" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="413.78270180381844" y="0" width="42.438488798299176" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="456.22119060211764" y="0" width="3.762780747845361" height="8" fill="#336790"/>
-                    <rect mask="url(#languages-bar)" x="459.98397134996304" y="0" width="0.015927801275432644" height="8" fill="#AA6746"/>
-                    <rect mask="url(#languages-bar)" x="459.9998991512385" y="0" width="0.00010084876153815682" height="8" fill="#3B2F63"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="255.2961830305323" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="255.2961830305323" y="0" width="84.35070456726666" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="339.6468875977989" y="0" width="74.13656020045669" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="413.7834477982556" y="0" width="42.43780379770848" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="456.22125159596413" y="0" width="3.762720012717701" height="8" fill="#336790"/>
+                    <rect mask="url(#languages-bar)" x="459.98397160868177" y="0" width="0.015927544184438338" height="8" fill="#AA6746"/>
+                    <rect mask="url(#languages-bar)" x="459.99989915286625" y="0" width="0.00010084713373605594" height="8" fill="#3B2F63"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -386,7 +386,7 @@
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="127.73869346733669 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="129.2964824120603 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g stroke-width="2" fill="none" fill-rule="evenodd">
@@ -414,10 +414,10 @@
                                     <span class="prefix"></span>
                                     Contributor
                                     <div class="value-wrapper">
-                                        <div class="value">165</div>
+                                        <div class="value">167</div>
                                     </div>
                                 </div>
-                                <div class="text">Opened 165 pull requests</div>
+                                <div class="text">Opened 167 pull requests</div>
                             </div>
                         </div>
                         <div class="achievement c largeable-width-half">
@@ -508,7 +508,7 @@
                                 <div class="title">
                                     <span class="prefix"></span>
                                     Maintainer
-                                    <span class="gh">ranked 267k out of 373m repositories</span>
+                                    <span class="gh">ranked 268k out of 373m repositories</span>
                                     <div class="value-wrapper">
                                         <div class="value">213</div>
                                     </div>
@@ -526,7 +526,7 @@
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="8.5678391959799 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="9.346733668341708 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g stroke-linecap="round" stroke-width="2" fill="none" fill-rule="evenodd">
@@ -554,10 +554,10 @@
                                     <span class="prefix"></span>
                                     Reviewer
                                     <div class="value-wrapper">
-                                        <div class="value">12</div>
+                                        <div class="value">13</div>
                                     </div>
                                 </div>
-                                <div class="text">Reviewed 12 pull requests</div>
+                                <div class="text">Reviewed 13 pull requests</div>
                             </div>
                         </div>
                         <div class="achievement c largeable-width-half">
